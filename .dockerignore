@@ -1,0 +1,16 @@
+.git
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.coverage
+htmlcov
+build
+dist
+*.egg-info
+artifacts
+data/raw
+data/imdb_train.csv
+data/imdb_test.csv
+.env
+.env.*
