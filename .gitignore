@@ -8,7 +8,9 @@ build/
 dist/
 *.egg-info/
 /artifacts/
-/data/
+/data/raw/
+/data/imdb_train.csv
+/data/imdb_test.csv
 .env
 .env.*
 !.env.example
